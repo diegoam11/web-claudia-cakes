@@ -18,11 +18,10 @@ export function SiteHeader() {
             className="inline-flex items-center transition-opacity hover:opacity-90"
           >
             <Image
-              src="/images/logo.png"
+              src="/images/logo.webp"
               alt="Logo de Claudia Cakes, tortas y cupcakes personalizados en Ventanilla, Lima"
-              width={200}
-              height={118}
-              priority
+              width={240}
+              height={144}
               className="h-auto w-24 md:w-28"
             />
           </Link>

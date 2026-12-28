@@ -1,24 +1,24 @@
 import type { NextConfig } from 'next';
 
-const mediaHostname = process.env.NEXT_PUBLIC_MEDIA_HOSTNAME || 'media.claudiacakes.site';
-
 const nextConfig: NextConfig = {
   output: 'standalone',
   poweredByHeader: false,
   images: {
-    formats: ['image/avif', 'image/webp'],
-    remotePatterns: [
+    // Images are pre-optimized WebP served directly from Cloudflare R2 CDN
+    unoptimized: true,
+  },
+  async headers() {
+    return [
       {
-        protocol: 'https',
-        hostname: mediaHostname,
-        pathname: '/**',
+        source: '/images/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
       },
-      {
-        protocol: 'https',
-        hostname: 'media.claudiacakes.site',
-        pathname: '/**',
-      },
-    ],
+    ];
   },
 };
 
