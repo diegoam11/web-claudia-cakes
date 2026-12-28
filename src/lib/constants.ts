@@ -11,7 +11,7 @@ export function getSiteUrl(): string {
 
 export function buildWhatsappUrl(cakeName?: string): string {
   const message = cakeName
-    ? `Hola! 😊 vi la torta "${cakeName}" 🎂 en su web y quería consultar`
-    : 'Hola! 😊 vi sus tortas 🎂 y quería consultar';
+    ? `Hola, vi "${cakeName}" en su web y quería hacer una consulta`
+    : 'Hola, vi su web y quería hacer una consulta';
   return `https://api.whatsapp.com/send?phone=${WHATSAPP_PHONE}&text=${encodeURIComponent(message)}`;
 }
