@@ -41,3 +41,23 @@ Para solo validar formato, ESLint, TypeScript y build de producción (como en CI
 ```bash
 npm run verify
 ```
+
+## CI/CD y despliegue (GitHub Actions + Docker)
+
+- **CI (`.github/workflows/ci.yml`):** se ejecuta en cada Pull Request hacia `main` corriendo `npm run verify` (Prettier, ESLint, TypeScript y `next build`).
+- **CD (`.github/workflows/cd.yml`):** al hacer merge a `main`:
+  1. Ejecuta `npm run verify`.
+  2. Construye la imagen Docker multi-stage en modo `standalone` (`Dockerfile`) y la publica en **GitHub Container Registry (`ghcr.io`)**.
+  3. Despliega por SSH en `/opt/web-claudia-cakes` usando `compose.prod.yml` (límite `256 MB`, sin `.env` en disco, conectado a `claudia-cakes-net` para consultar a `ms-claudia-cakes` por red interna).
+
+### Secrets requeridos en GitHub (Environment: `production`)
+
+| Secret                       | Descripción                                                            |
+| :--------------------------- | :--------------------------------------------------------------------- |
+| `SSH_HOST`                   | IP o hostname del servidor de producción                               |
+| `SSH_USER`                   | Usuario SSH con permisos para ejecutar Docker (`deploy`)               |
+| `SSH_PRIVATE_KEY`            | Llave privada SSH en formato PEM para conectarse al servidor           |
+| `API_INTERNAL_BASE_URL`      | URL interna del backend en Docker (ej. `http://ms-claudia-cakes:8080`) |
+| `NEXT_PUBLIC_API_BASE_URL`   | URL pública del backend (ej. `https://api.claudiacakes.site`)          |
+| `NEXT_PUBLIC_SITE_URL`       | URL canónica del sitio (ej. `https://www.claudiacakes.site`)           |
+| `NEXT_PUBLIC_MEDIA_HOSTNAME` | Dominio de imágenes en Cloudflare R2 (ej. `media.claudiacakes.site`)   |

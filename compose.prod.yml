@@ -1,0 +1,22 @@
+services:
+  web:
+    image: ${IMAGE:?Required variable IMAGE is missing}
+    container_name: web-claudia-cakes
+    restart: unless-stopped
+    mem_limit: 256m
+    environment:
+      NODE_ENV: production
+      API_INTERNAL_BASE_URL: ${API_INTERNAL_BASE_URL:?Required variable API_INTERNAL_BASE_URL is missing}
+      NEXT_PUBLIC_API_BASE_URL: ${NEXT_PUBLIC_API_BASE_URL:?Required variable NEXT_PUBLIC_API_BASE_URL is missing}
+      NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:?Required variable NEXT_PUBLIC_SITE_URL is missing}
+      NEXT_PUBLIC_MEDIA_HOSTNAME: ${NEXT_PUBLIC_MEDIA_HOSTNAME:?Required variable NEXT_PUBLIC_MEDIA_HOSTNAME is missing}
+      NODE_OPTIONS: ${NODE_OPTIONS:---max-old-space-size=192}
+    ports:
+      # Bound to localhost only (Nginx reverse proxy handles public HTTPS traffic)
+      - '127.0.0.1:3000:3000'
+    networks:
+      - claudia-cakes-net
+
+networks:
+  claudia-cakes-net:
+    external: true
