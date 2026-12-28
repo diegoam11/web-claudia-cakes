@@ -47,7 +47,7 @@ export function HeroBanner({ featuredCakes, totalCakes }: HeroBannerProps) {
               hasShowcase ? 'mx-auto lg:mx-0' : 'mx-auto'
             }`}
           >
-            Tortas y cupcakes personalizados en Ventanilla y Lima.
+            Tortas y cupcakes personalizados en Ventanilla y todo Lima.
           </p>
 
           <div

@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og';
 
-export const alt = 'Claudia Cakes — Tortas y cupcakes personalizados en Ventanilla, Lima';
+export const alt = 'Claudia Cakes — Tortas personalizadas en Ventanilla y todo Lima';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -64,18 +64,18 @@ export default function OpenGraphImage() {
             marginBottom: '24px',
           }}
         >
-          Tortas y cupcakes personalizados para tus momentos especiales
+          Tortas y cupcakes personalizados a pedido
         </div>
         <div
           style={{
             fontSize: '24px',
-            color: '#766661',
+            color: '#635550',
             backgroundColor: '#FDF2F6',
             padding: '10px 28px',
             borderRadius: '9999px',
           }}
         >
-          Ventanilla · Lima, Perú
+          Ventanilla y todo Lima · Perú
         </div>
       </div>
     </div>,
