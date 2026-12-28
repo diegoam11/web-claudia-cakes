@@ -1,0 +1,26 @@
+# Git & GitHub
+.git
+.gitignore
+.gitattributes
+.github
+
+# Dependencies & build output
+node_modules/
+.next/
+out/
+build/
+
+# Local environment & secrets
+.env
+.env.*
+
+# IDE, OS & misc
+.idea/
+.vscode/
+.DS_Store
+AGENTS.md
+README.md
+compose*.yml
+Dockerfile
+*.log
+*.tsbuildinfo
