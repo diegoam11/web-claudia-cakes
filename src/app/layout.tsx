@@ -29,17 +29,17 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${SITE_NAME} | Pastelería en Ventanilla, Lima`,
+    default: `${SITE_NAME} | Tortas Personalizadas en Ventanilla y todo Lima`,
     template: `%s | ${SITE_NAME}`,
   },
   description:
-    'Claudia Cakes — Tortas y cupcakes personalizados en Ventanilla y en todo Lima. Hechos con amor y detalles únicos para cumpleaños, bodas y celebraciones.',
+    'Tortas y cupcakes personalizados a pedido en Ventanilla y todo Lima. Diseños para cumpleaños, bautizos, 15 años, infantiles y adultos. Cotiza por WhatsApp.',
   keywords: [
+    'tortas personalizadas en lima',
     'tortas personalizadas en ventanilla',
-    'tortas en ventanilla',
-    'cupcakes en ventanilla',
+    'tortas a pedido en lima',
+    'cupcakes personalizados lima',
     'pastelería en ventanilla',
-    'tortas personalizadas lima',
     'Claudia Cakes',
   ],
   authors: [{ name: SITE_NAME }],
@@ -63,15 +63,15 @@ export const metadata: Metadata = {
     locale: 'es_PE',
     url: siteUrl,
     siteName: SITE_NAME,
-    title: `${SITE_NAME} | Tortas y cupcakes personalizados en Ventanilla, Lima`,
+    title: `${SITE_NAME} | Tortas Personalizadas en Ventanilla y todo Lima`,
     description:
-      'Tortas y cupcakes personalizados hechos a pedido con detalles únicos en Ventanilla y todo Lima.',
+      'Tortas y cupcakes personalizados a pedido en Ventanilla y todo Lima. Diseños para cumpleaños, bautizos, 15 años, infantiles y adultos.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: `${SITE_NAME} | Pastelería en Ventanilla, Lima`,
+    title: `${SITE_NAME} | Tortas Personalizadas en Ventanilla y todo Lima`,
     description:
-      'Tortas y cupcakes personalizados hechos a pedido con detalles únicos en Ventanilla y todo Lima.',
+      'Tortas y cupcakes personalizados a pedido en Ventanilla y todo Lima. Diseños para cumpleaños, bautizos, 15 años, infantiles y adultos.',
   },
 };
 
