@@ -23,7 +23,7 @@ export function SiteFooter() {
           </a>
         </div>
 
-        <p className="mt-2 text-xs text-muted/80">
+        <p className="mt-2 text-xs text-muted">
           © {year} {SITE_NAME}. Todos los derechos reservados.
         </p>
       </div>

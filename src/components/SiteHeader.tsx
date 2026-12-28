@@ -29,7 +29,7 @@ export function SiteHeader() {
 
         <div className="hidden justify-end md:flex">
           <WhatsappLink
-            ariaLabel="Cotizar por WhatsApp"
+            ariaLabel="Cotizar pedido por WhatsApp"
             className="inline-flex items-center gap-2 rounded-full bg-berry px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-berry-dark hover:shadow-md"
           >
             <Image
