@@ -104,6 +104,7 @@ export function HeroBanner({ featuredCakes, totalCakes }: HeroBannerProps) {
                 alt={`${primaryCake.name} — Claudia Cakes`}
                 fill
                 priority
+                fetchPriority="high"
                 sizes="(max-width: 1024px) 55vw, 28vw"
                 className="object-contain p-3 transition-transform duration-500 group-hover:scale-105"
               />
@@ -119,7 +120,6 @@ export function HeroBanner({ featuredCakes, totalCakes }: HeroBannerProps) {
                   src={secondaryCake.imageUrl}
                   alt={`${secondaryCake.name} — Claudia Cakes`}
                   fill
-                  priority
                   sizes="(max-width: 1024px) 40vw, 20vw"
                   className="object-contain p-2.5 transition-transform duration-500 group-hover:scale-105"
                 />
@@ -134,7 +134,6 @@ export function HeroBanner({ featuredCakes, totalCakes }: HeroBannerProps) {
                   src={tertiaryCake.imageUrl}
                   alt={`${tertiaryCake.name} — Claudia Cakes`}
                   fill
-                  priority
                   sizes="(max-width: 1024px) 40vw, 20vw"
                   className="object-contain p-2.5 transition-transform duration-500 group-hover:scale-105"
                 />

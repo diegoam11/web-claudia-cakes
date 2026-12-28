@@ -71,7 +71,7 @@ export function CakeGrid({ cakes, hasError, hasActiveFilters }: CakeGridProps) {
   return (
     <>
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-5 sm:grid-cols-2 lg:grid-cols-3 md:px-8">
-        {cakes.map((cake, index) => (
+        {cakes.map((cake) => (
           <article
             key={cake.id}
             className="group overflow-hidden rounded-2xl border border-stone-200/70 bg-white shadow-[0_2px_12px_rgba(74,51,45,0.06)] transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_14px_30px_rgba(74,51,45,0.12)]"
@@ -88,7 +88,6 @@ export function CakeGrid({ cakes, hasError, hasActiveFilters }: CakeGridProps) {
                   alt={`${cake.name} — torta personalizada Claudia Cakes`}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  priority={index < 3}
                   className="object-contain p-3 transition-transform duration-500 group-hover:scale-105"
                 />
                 <span className="pointer-events-none absolute right-3 bottom-3 rounded-full border border-stone-200/80 bg-white/95 px-3 py-1 text-xs font-medium text-cocoa opacity-0 shadow-sm backdrop-blur-sm transition-opacity duration-200 group-hover:opacity-100">

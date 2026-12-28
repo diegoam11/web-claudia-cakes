@@ -5,19 +5,20 @@ import './globals.css';
 
 const merriweather = Merriweather({
   subsets: ['latin'],
-  weight: ['300', '400', '700'],
+  weight: ['400'],
   variable: '--font-merriweather',
   display: 'swap',
 });
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+  weight: ['400', '500', '600'],
   variable: '--font-plus-jakarta',
   display: 'swap',
 });
 
 const siteUrl = getSiteUrl();
+const mediaOrigin = `https://${process.env.NEXT_PUBLIC_MEDIA_HOSTNAME || 'media.claudiacakes.site'}`;
 
 export const viewport: Viewport = {
   themeColor: '#FAF9F6',
@@ -77,6 +78,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="es" className={`${merriweather.variable} ${plusJakartaSans.variable}`}>
+      <head>
+        <link rel="preconnect" href={mediaOrigin} crossOrigin="anonymous" />
+        <link rel="dns-prefetch" href={mediaOrigin} />
+      </head>
       <body className="min-h-screen flex flex-col bg-cream text-ink">{children}</body>
     </html>
   );
