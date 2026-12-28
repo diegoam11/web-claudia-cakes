@@ -17,7 +17,7 @@ export function FloatingSocialButtons() {
       >
         <Image
           src="/images/tiktok.svg"
-          alt="TikTok"
+          alt=""
           width={26}
           height={26}
           className="h-6 w-6 brightness-0 invert"
@@ -30,7 +30,7 @@ export function FloatingSocialButtons() {
       >
         <Image
           src="/images/whatsapp.svg"
-          alt="WhatsApp"
+          alt=""
           width={28}
           height={28}
           className="h-7 w-7 brightness-0 invert"

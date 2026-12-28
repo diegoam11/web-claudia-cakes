@@ -35,7 +35,7 @@ export function Pagination({ currentPage, totalPages, selectedCategoryIds }: Pag
   }
 
   const baseButton =
-    'inline-flex h-10 min-w-10 items-center justify-center rounded-xl border px-3 text-sm font-medium transition-all duration-200 md:h-11 md:min-w-11 md:px-4';
+    'inline-flex h-11 min-w-11 items-center justify-center rounded-xl border px-3.5 text-sm font-medium transition-all duration-200 md:px-4';
 
   return (
     <nav

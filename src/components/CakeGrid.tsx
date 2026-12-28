@@ -170,8 +170,8 @@ export function CakeGrid({ cakes, hasError, hasActiveFilters }: CakeGridProps) {
               <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:justify-center">
                 <WhatsappLink
                   cakeName={selectedCake.name}
-                  ariaLabel={`Consultar por ${selectedCake.name} en WhatsApp`}
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#1ebe5d] hover:shadow-md"
+                  ariaLabel={`Consultar por esta torta (${selectedCake.name}) en WhatsApp`}
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#15803D] px-6 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#166534] hover:shadow-md"
                 >
                   <Image
                     src="/images/whatsapp.svg"
