@@ -9,7 +9,7 @@ export function buildBakeryJsonLd(cakes: CakeResponse[]): Record<string, unknown
     '@type': 'Bakery',
     name: SITE_NAME,
     description:
-      'Pastelería artesanal especializada en tortas y cupcakes personalizados en Ventanilla y todo Lima, Perú.',
+      'Pastelería artesanal en Ventanilla especializada en tortas y cupcakes personalizados a pedido para Ventanilla, Mi Perú, Puente Piedra y Callao, Perú.',
     url: siteUrl,
     logo: `${siteUrl}/images/logo.png`,
     image: `${siteUrl}/opengraph-image`,
@@ -19,15 +19,15 @@ export function buildBakeryJsonLd(cakes: CakeResponse[]): Record<string, unknown
     sameAs: [TIKTOK_URL],
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Ventanilla',
       addressLocality: 'Ventanilla',
-      addressRegion: 'Lima',
+      addressRegion: 'Callao',
       addressCountry: 'PE',
     },
     areaServed: [
       { '@type': 'City', name: 'Ventanilla' },
+      { '@type': 'City', name: 'Mi Perú' },
+      { '@type': 'City', name: 'Puente Piedra' },
       { '@type': 'City', name: 'Callao' },
-      { '@type': 'City', name: 'Lima' },
     ],
     contactPoint: {
       '@type': 'ContactPoint',

@@ -8,7 +8,7 @@ export function SiteHeader() {
       <div className="mx-auto grid max-w-6xl grid-cols-1 items-center px-5 py-2 md:grid-cols-3 md:px-8 md:py-2.5">
         <div className="hidden items-center gap-2 text-xs font-medium tracking-wide text-muted md:flex">
           <span className="inline-block h-2 w-2 rounded-full bg-berry/80" aria-hidden="true" />
-          <span>Ventanilla · Lima, Perú</span>
+          <span>Ventanilla · Callao, Perú</span>
         </div>
 
         <div className="flex justify-center">
@@ -19,7 +19,7 @@ export function SiteHeader() {
           >
             <Image
               src="/images/logo.webp"
-              alt="Logo de Claudia Cakes, tortas y cupcakes personalizados en Ventanilla, Lima"
+              alt="Logo de Claudia Cakes, pastelería de tortas y cupcakes personalizados en Ventanilla"
               width={240}
               height={144}
               className="h-auto w-24 md:w-28"
