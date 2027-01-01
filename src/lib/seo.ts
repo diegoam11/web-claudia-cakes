@@ -37,19 +37,18 @@ export function buildBakeryJsonLd(cakes: CakeResponse[]): Record<string, unknown
     },
     ...(cakes.length > 0
       ? {
-          hasOfferCatalog: {
-            '@type': 'OfferCatalog',
+          hasMenu: {
+            '@type': 'Menu',
             name: 'Catálogo de tortas y cupcakes personalizados',
-            itemListElement: cakes.map((cake, index) => ({
-              '@type': 'ListItem',
-              position: index + 1,
-              item: {
-                '@type': 'Product',
+            hasMenuSection: {
+              '@type': 'MenuSection',
+              name: 'Tortas y cupcakes personalizados',
+              hasMenuItem: cakes.map((cake) => ({
+                '@type': 'MenuItem',
                 name: cake.name,
                 image: cake.imageUrl,
-                brand: { '@type': 'Brand', name: SITE_NAME },
-              },
-            })),
+              })),
+            },
           },
         }
       : {}),
