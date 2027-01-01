@@ -35,7 +35,7 @@ export function HeroBanner({ featuredCakes, totalCakes }: HeroBannerProps) {
             }`}
           >
             <span className="h-0.5 w-7 rounded-full bg-berry" aria-hidden="true" />
-            <span>Pastelería a pedido</span>
+            <span>Pastelería en Ventanilla</span>
           </div>
 
           <h1 className="font-serif text-4xl leading-[1.15] font-normal tracking-tight text-cocoa sm:text-5xl">
@@ -47,7 +47,7 @@ export function HeroBanner({ featuredCakes, totalCakes }: HeroBannerProps) {
               hasShowcase ? 'mx-auto lg:mx-0' : 'mx-auto'
             }`}
           >
-            Tortas y cupcakes personalizados en Ventanilla y todo Lima.
+            Tortas y cupcakes personalizados a pedido en Ventanilla, Puente Piedra y Callao.
           </p>
 
           <div
@@ -87,7 +87,9 @@ export function HeroBanner({ featuredCakes, totalCakes }: HeroBannerProps) {
               •
             </span>
             <span>
-              {totalCakes > 0 ? `+${totalCakes} creaciones en catálogo` : 'Ventanilla y todo Lima'}
+              {totalCakes > 0
+                ? `+${totalCakes} creaciones en catálogo`
+                : 'Ventanilla, Puente Piedra y Callao'}
             </span>
           </div>
         </div>

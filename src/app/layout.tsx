@@ -29,17 +29,19 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${SITE_NAME} | Tortas Personalizadas en Ventanilla y todo Lima`,
+    default: `${SITE_NAME} | Tortas Personalizadas en Ventanilla`,
     template: `%s | ${SITE_NAME}`,
   },
   description:
-    'Tortas y cupcakes personalizados a pedido en Ventanilla y todo Lima. Diseños para cumpleaños, bautizos, 15 años, infantiles y adultos. Cotiza por WhatsApp.',
+    'Pastelería en Ventanilla: tortas y cupcakes personalizados para cumpleaños, bautizos, 15 años e infantiles. Atendemos Ventanilla, Puente Piedra y Callao.',
   keywords: [
-    'tortas personalizadas en lima',
+    'tortas en ventanilla',
     'tortas personalizadas en ventanilla',
-    'tortas a pedido en lima',
-    'cupcakes personalizados lima',
     'pastelería en ventanilla',
+    'cupcakes personalizados ventanilla',
+    'tortas personalizadas puente piedra',
+    'tortas personalizadas callao',
+    'tortas a pedido ventanilla',
     'Claudia Cakes',
   ],
   authors: [{ name: SITE_NAME }],
@@ -63,15 +65,15 @@ export const metadata: Metadata = {
     locale: 'es_PE',
     url: siteUrl,
     siteName: SITE_NAME,
-    title: `${SITE_NAME} | Tortas Personalizadas en Ventanilla y todo Lima`,
+    title: `${SITE_NAME} | Tortas Personalizadas en Ventanilla`,
     description:
-      'Tortas y cupcakes personalizados a pedido en Ventanilla y todo Lima. Diseños para cumpleaños, bautizos, 15 años, infantiles y adultos.',
+      'Pastelería en Ventanilla: tortas y cupcakes personalizados para cumpleaños, bautizos, 15 años e infantiles. Atendemos Ventanilla, Puente Piedra y Callao.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: `${SITE_NAME} | Tortas Personalizadas en Ventanilla y todo Lima`,
+    title: `${SITE_NAME} | Tortas Personalizadas en Ventanilla`,
     description:
-      'Tortas y cupcakes personalizados a pedido en Ventanilla y todo Lima. Diseños para cumpleaños, bautizos, 15 años, infantiles y adultos.',
+      'Pastelería en Ventanilla: tortas y cupcakes personalizados para cumpleaños, bautizos, 15 años e infantiles. Atendemos Ventanilla, Puente Piedra y Callao.',
   },
 };
 

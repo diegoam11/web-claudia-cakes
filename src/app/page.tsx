@@ -105,7 +105,7 @@ export default async function HomePage({ searchParams }: HomePageProps) {
               id="catalog-heading"
               className="font-serif text-2xl font-normal text-berry md:text-3xl"
             >
-              Mi trabajo
+              Catálogo de tortas
             </h2>
             {cakePage.totalElements > 0 && (
               <p className="mt-2 text-sm text-muted">

@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og';
 
-export const alt = 'Claudia Cakes — Tortas personalizadas en Ventanilla y todo Lima';
+export const alt = 'Claudia Cakes — Tortas personalizadas en Ventanilla, Puente Piedra y Callao';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -75,7 +75,7 @@ export default function OpenGraphImage() {
             borderRadius: '9999px',
           }}
         >
-          Ventanilla y todo Lima · Perú
+          Ventanilla · Puente Piedra · Callao
         </div>
       </div>
     </div>,
